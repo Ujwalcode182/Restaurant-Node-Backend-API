@@ -1,0 +1,20 @@
+{
+  "name": "restaurant-search-service",
+  "version": "1.0.0",
+  "description": "Simple backend service to search restaurants by dish with price range filter",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
+
